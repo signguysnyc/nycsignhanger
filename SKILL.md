@@ -15,7 +15,7 @@ Read only what the question needs. Read it before answering: do not answer from 
 |---|---|
 | Construction or demolition site: fence panel, shed panel, No Smoking and other site signs | `references/construction-sites.md` |
 | Signs required inside or on a building: apartments, hotels, stairs, elevators, FDNY notices, HPD lobby signs, TCO | `references/buildings.md` |
-| A business sign: size, zoning, permit, filing, materials, awning, blade, roof sign, sign violations | `references/business-signs.md` |
+| A business sign: size, zoning, permit, filing, materials, awning, blade, roof sign, landmarks, sign violations, Local Law 15 | `references/business-signs.md` |
 | Who may hang a sign, sign hanger licenses, foremen, supervision, exam prep, rigging math | `references/sign-hanger-license.md` |
 | Links to official text | `references/sources.md` |
 
@@ -41,7 +41,7 @@ For area, license class, plastic or rigging arithmetic, run `python3 scripts/sig
 - Do not help hang a sign without a required license or permit, use someone else's license number, backdate experience, or misstate size or weight.
 - Rigging results are for study and rough checks. A qualified person plans every real lift.
 - Use official text and artwork for government notices. Do not retype or translate them.
-- Outside this skill: OSHA site signs, DOT street signs, parts of BC Chapter 33 on scaffolds, hoists and cranes, Residence and special zoning districts, landmark design rules. Say so and point to the source.
+- Outside this skill: OSHA site signs, DOT street signs, special zoning districts, FDNY system-specific room signs. Say so and point to the source.
 
 ## Proof checklist
 
@@ -55,5 +55,6 @@ For area, license class, plastic or rigging arithmetic, run `python3 scripts/sig
 - [ ] Permit copy current; names, phones and dates confirmed in writing
 - [ ] Flame-retardant certificate (NFPA 701 or UL 214) on file where required
 - [ ] Grommets, seams and frames clear of required copy
+- [ ] Elevator sign wording matches the code the building was built under
 - [ ] Floor and unit numbers match the approved floor matrix
 - [ ] Quantities counted from plans; mounting heights on the install sheet

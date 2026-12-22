@@ -30,3 +30,10 @@ Checked 2026-12-22 unless noted. Government pages change: open the source for an
 - Exam bulletin: https://www.cpshr.us/wp-content/uploads/NYCDOB-CIB__Master-Rigger-Sign-Hanger-Tower-Crane-Rigger-08.28.24.pdf
 - Local Law 15 of 2026: https://www.nyc.gov/site/buildings/safety/sign-ll15of2026.page and https://www.nyc.gov/assets/buildings/local_laws/ll15of2026.pdf
 - Owner sign requirements: https://home4.nyc.gov/site/buildings/property-or-business-owner/project-requirements-owner-signs.page
+- BC 202 definitions (critical pick): https://www.nyc.gov/assets/buildings/codes-pdf/cons_codes_2022/2022BC_Chapter02_DefinitionsWBwm.pdf
+- BC Chapter 30, elevator landing signs: https://www.nyc.gov/assets/buildings/codes-pdf/cons_codes_2022/2022BC_Chapter30_ElevatorsWBwm.pdf
+- BC 1023.10: https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-174157
+- Zoning, residence signs (ZR 22-20): https://zr.planning.nyc.gov/entityprint/pdf/node/18156
+- Zoning, commercial area and lighting (ZR 32-64): https://zr.planning.nyc.gov/print/pdf/node/17865
+- LPC signage guide: https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter5_Signage.pdf
+- LPC proposed 2026 rules: https://www.nyc.gov/assets/lpc/downloads/pdf/Rules/Proposed_Rules_2026_Public_Hearing_11172026.pdf

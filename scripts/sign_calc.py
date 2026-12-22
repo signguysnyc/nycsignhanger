@@ -21,7 +21,7 @@ def base_district(d):
     return d
 
 
-def zoning(district, frontage, lit, residences=False):
+def zoning(district, frontage, lit, residences=False, indirect=False):
     """Return (total_cap or None, per_sign_cap or None, note). None means no limit."""
     d = base_district(district)
     b = d.split("-")[0]
@@ -35,13 +35,16 @@ def zoning(district, frontage, lit, residences=False):
         return min(3 * frontage, 50 if lit else 150), None, "ZR 32-642, 32-643"
     if b == "C3" or d in C5_LOW:
         if lit:
-            raise ValueError(f"{d}: illuminated limit not in this skill. VERIFY in ZR 32-64")
+            raise ValueError(f"{d}: ZR 32-643 to 32-645 list no illuminated allowance. Treat as not permitted "
+                             "unless DOB or a special district rule says otherwise")
         return (50 if b == "C3" else min(3 * frontage, 200)), None, "ZR 32-642"
     if b in ("C4", "C5", "C6", "C7"):
         return min(5 * frontage, 500), None, "ZR 32-642, 32-644"
     if b == "C8":
         return (5 if lit else 6) * frontage, 500 if lit else 750, "ZR 32-642, 32-645"
-    return (5 if lit else 6) * frontage, 500 if lit else (750 if residences else 1200), "ZR 42-60"
+    if indirect:
+        return 5 * frontage, 500 if residences else 750, "ZR 42-63"
+    return (5 if lit else 6) * frontage, 500 if lit else (750 if residences else 1200), "ZR 42-63"
 
 
 def hang(area, weight, projection=0, special=False):
@@ -87,6 +90,7 @@ def main():
     a.add_argument("--district", required=True)
     a.add_argument("--frontage", type=float, required=True)
     a.add_argument("--lit", action="store_true")
+    a.add_argument("--indirect", action="store_true", help="indirectly lit; only changes M districts")
     a.add_argument("--residences", action="store_true", help="M district that allows residences")
     a = s.add_parser("hang")
     a.add_argument("--area", type=float, required=True)
@@ -108,7 +112,7 @@ def main():
     v = p.parse_args()
     try:
         if v.cmd == "zoning":
-            total, each, note = zoning(v.district, v.frontage, v.lit, v.residences)
+            total, each, note = zoning(v.district, v.frontage, v.lit or v.indirect, v.residences, v.indirect)
             print("Total sign area:", "no limit" if total is None else f"{total:g} sq ft")
             if each:
                 print(f"Largest single sign: {each:g} sq ft")

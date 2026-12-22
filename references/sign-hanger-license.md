@@ -12,7 +12,7 @@ A sign on the outside of a building may be hoisted, lowered, hung or attached on
 | Foreman's experience | 3 years | 5 years |
 | Exams | Practical | Written and practical |
 
-**No license needed** (28-415.2): a sign that is 75 sq ft or less **and** 25 lb or less; also signs standing directly on the ground, directional signs, temporary construction signs and signs placed by the city. VERIFY the exact wording of these last four before relying on them.
+**No license needed** (28-415.2, as summarized by DOB): a sign that is 75 sq ft or less on one face **and** 25 lb or less; signs supported directly on the ground; directional signs; temporary signs put up during construction and related to that work.
 
 Do not mix up the thresholds:
 
@@ -28,13 +28,27 @@ Check a license on DOB's license search before hiring. The license belongs to a 
 ## 2. Supervision (1 RCNY 104-21)
 
 - **Planning:** the licensee personally plans equipment setup and operation for every job. This cannot be delegated, except where BC Chapter 33 allows a design by a registered design professional.
-- **Critical picks:** the licensee must be on site the whole time and personally perform or supervise. "Critical pick" is defined in BC 3302.1: read it before deciding a lift is not critical.
+- **Critical picks:** the licensee must be on site the whole time and personally perform or supervise. See the definition below.
 - **Other picks:** the licensee may be off site only if a designated foreman is there continuously, carries the DOB Designated Foreman Card, and is in frequent direct contact; the licensee is readily available; and the licensee has personally visited and approved the founding of any crane, derrick, work platform or suspended scaffold before work starts and after each change.
 - **Foreman:** on the licensee's payroll and workers' compensation, 18 or older, reads and writes English, with the experience above.
 - **Paperwork:** notarized designation on form LIC70. No foreman duties until DOB issues the card. Update within one week when a foreman leaves.
 - **Crew:** everyone hanging signs works under the licensee's supervision.
 - **Suspended scaffold users:** certificate of fitness from the licensee and a valid training card; the licensee keeps written records and copies.
-- **Site danger signs:** trade guidance describes two, at least 18 x 24 in, "DANGER" 6 in high, with licensee name, address, license type and number. The rule text checked here does not contain this. VERIFY the source before quoting it.
+- **Danger signs with the licensee's name:** some guides say two signs, 18 x 24 in. This was not found in 1 RCNY 104-21 or in the BC 3314 to 3321 text reviewed. Do not quote it as a current rule. Warning signs or barriers to keep the public out from under hoisting equipment **are** required (BC 3316.7.7).
+
+### Critical pick (BC 202)
+
+A lift outside a building is critical if **any one** of these is true:
+
+1. Load is at or above 95% of the rated capacity of the hoisting or rigging equipment
+2. Load is asymmetrical and has no lifting connections from its maker
+3. Wind sail area is over 500 sq ft
+4. Added risk from clearance, drift or other interference
+5. Load is fragile or thin-shelled without standard rigging ears
+6. More than one power-operated hoist is needed (tandem pick)
+7. Out-of-the-ordinary rigging equipment, methods or setup
+
+Large or odd-shaped signs often meet 2, 4 or 5. If unsure, treat it as critical: the licensee stays on site. An older version of the sign hanger rule used 1,500 sq ft for wind sail area; do not use it.
 
 ## 3. Getting the Master license
 
@@ -59,15 +73,20 @@ There are no official sample questions. When asked for practice questions, write
 
 ## 4. Cranes and scaffolds: study facts
 
-Study aid, not a lift plan. Source: 1 RCNY 3319-01 and DOB's scaffold summary of the 2014 code. VERIFY against the current text for real work.
+Study aid, not a lift plan. Sources: 2022 BC 3314, 3316 and 3319, and 1 RCNY 3319-01. Read the current text for real work.
 
 - Frequent inspection by the operator before each shift, logged. Periodic inspection every 1 to 12 months.
 - Remove running rope at 6 broken wires in one lay, or 3 in one strand in one lay. Rotation-resistant rope: 2 in 6 diameters or 4 in 30.
 - Keep 3 full wraps on the drum. Never reuse old rope for slings.
 - Power lines: 20 ft by default; 10 ft if confirmed 50 kV or less; 15 ft over 50 to 200 kV.
-- Wind: stop at 30 mph, or the manufacturer's limit if lower.
+- Wind: no picks above 30 mph (3-second gust), or the manufacturer's or plan's limit if lower (3316.7.8). Suspended scaffold work stops above 30 mph (3314.4.4.6).
 - Operator stays at the controls while a load hangs. Nobody under the load.
-- Suspended scaffolds: designed by an engineer or architect, with a limited exception for a licensed sign hanger's two-point, single-tier scaffold used only for signs; notify DOB 24 to 48 hours before first installation and before final removal; inspect before every shift.
+- Rated load capacity posted on hoisting equipment (3316.7.5); capacity plate on every fork truck (3320.8.1); "No smoking" at fueling areas (3316.7.6).
+- Crane certificates of approval, operation and on-site inspection where required (3319.3 to 3319.6).
+- **Suspended scaffolds:** a licensed sign hanger may design a two-point, single-tier scaffold used only for sign hanging, and may supervise its installation, removal and use (3314.3.2, 3314.4.1.1, 3314.4.2.1). Otherwise an engineer or architect designs it.
+- A two-point, single-tier scaffold hung from a parapet by C-hooks needs no permit (3314.2).
+- Notify DOB 24 to 48 hours before installing or removing an adjustable suspended scaffold (3314.4.1.5). Inspect before every shift.
+- Suspended scaffold workers: DOB-approved 16-hour course, then an 8-hour refresher every 4 years (3314.4.5.4).
 
 ## 5. Rigging math
 

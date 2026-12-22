@@ -56,10 +56,13 @@ Letter height: the code text sets none for the shed panel. The 1 in minimum belo
 - **Other legally required temporary signs (3301.9.5)** go inside the site, facing workers and not the public, unless a law says otherwise.
 - **Replacement business signs (3301.9.6).** If a shed, fence or scaffold hides a lawful existing sign, a temporary one may go directly in front of that storefront: 4 ft high maximum, no larger than the hidden sign, no projection, not above or below a shed parapet, not hanging under the deck, not on a shed end unless a lawful projecting sign is hidden there.
 - **No advertising (3301.9.7) and no illuminated business or advertising signs (3301.9.8)** on protective structures or equipment. Refuse to design branded fence wrap or shed banners as "allowed" without written confirmation from DOB or the design professional. DOB's page also says a temporary sign shown for more than 30 days needs a permit.
-- **Sprinkler and standpipe connections:** metal "Sprinkler Connection" (3303.7.4.2) and "Standpipe Connection" (3303.8.2) signs, with a red light at night. DOB's standpipe rule 1 RCNY 3310-01 quotes the wording as "Standpipe Siamese Connection". VERIFY wording with the site safety manager.
+- **Sprinkler and standpipe connections:** metal "Sprinkler Connection" (3303.7.4.2) and "Standpipe Connection" (3303.8.2) signs, with a red light at night. The 2022 code repeats "Standpipe Connection" in 3310.8. An older inspection rule (1 RCNY 3310-01) says "Standpipe Siamese Connection": use the 2022 wording.
 - **Dry standpipe with air pressure:** sign at the fire department connection showing where the manual air release is (3303.8.1).
 - **Floor number and elevation signs** at hoistway and stair landings when the building is over 420 ft or floor numbers are not sequential (3303.7.6).
-- **Not reviewed:** BC Chapter 33 after section 3303.11.2 (scaffolds, hoists, cranes, excavation, demolition) may contain more sign rules. OSHA danger, PPE and fall signs and DOT street and sidewalk signs are also outside this file. Tell the user, and check them when relevant.
+- **Other posted items in Chapter 33:** load limits and boundaries marked on temporary loading decks (3305.8.7.4); a sign at each ramp or runway access saying vehicles or persons (3315.1.7); rated load on hoisting equipment (3316.7.5); "No smoking" at fueling and fuel storage areas (3316.7.6); warning signs or barriers around hoisting work (3316.7.7); names of formwork inspectors and foreman in the field office (3305.3.3.1). The code gives no sizes for these.
+- **Shed signs:** only signs allowed by 3301.9 and shown on the shed drawings, installed by the permit holder or someone it authorizes (3307.6.5.14). Get that authorization before installing. Artwork may not cover required signs (3307.11.4).
+- **Work in the street or sidewalk:** warning and traffic signs follow DOT rules (3307.4).
+- **Outside this file:** OSHA danger, PPE and fall signs, and DOT sign designs. Say so, and check OSHA 1926 Subpart G and DOT when relevant.
 
 ## 2. Construction sites: FDNY (Fire Code Chapter 33, 2022)
 
