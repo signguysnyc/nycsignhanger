@@ -41,7 +41,7 @@ Quantities: Fire Safety Notice = units + common area. Close the Door = enclosed 
 
 ### Address numbers (FC 505.1)
 
-On or near the building, plainly visible from the street, contrasting, Arabic numerals or letters. Also subject to the Building Code, HPD and borough president rules.
+On or near the building, plainly visible from the street, contrasting, Arabic numerals or letters, **at least 4 in high with a 1/2 in stroke**. Also subject to the Building Code, HPD and borough president rules.
 
 ## 2. Building interiors: DOB
 
@@ -50,8 +50,8 @@ On or near the building, plainly visible from the street, contrasting, Arabic nu
 - **Stair ID letter** on both sides of each stair door; letters at least 3 in high (1023.9.1).
 - **Floor identification sign** at each landing when an interior exit stair connects **more than 3 stories**: floor level, top and bottom of the stair, stair ID, story of exit discharge, roof access for the Fire Department (1023.9.2). Design (1023.9.4): at least 18 x 12 in; floor number at least 5 in high, centered; all other letters and numbers at least 1 in; top of sign 5 ft above the landing, readable with the door open or closed; nonglare; light on dark or dark on light. Where luminous egress markings are required (BC 1025), the sign must be made of those luminous materials.
 - **Tactile floor sign** with raised characters and braille per ICC A117.1, next to the door on the stair side (1023.9.3).
-- **Elevator lobby door:** where two or more doors lead from a stair landing to the floor, the door with direct access to an enclosed elevator lobby needs an elevator lobby sign on or beside it (1023.10). VERIFY the exact wording in the section.
-- **Locked stair doors:** re-entry signs per 1031.4.1 to 1031.4.3 (1023.9.5). In high-rises whose doors unlock only in an emergency, stair signs must say re-entry is provided only during fire emergencies (403.5.3). VERIFY exact wording.
+- **Elevator lobby door:** "Elevator Lobby", on or beside the door to an enclosed elevator lobby, where a landing has two or more doors to the floor (1023.10).
+- **Stair re-entry signs** (1031.4): wording depends on whether and where the stair doors allow re-entry. All versions and sizes are in `code-index.md`. Get the door hardware schedule before writing copy.
 - **Elevator landing sign** (BC 3002.3), every floor: "IN FIRE EMERGENCY, DO NOT USE ELEVATOR. USE THE EXIT STAIRS." Red block letters at least 1/2 in on white; at least 10 x 12 in; includes a diagram showing the sign's location and each stair and its letter; directly above a call button, top no more than 6 ft above the floor. If the diagram is posted separately: landing sign at least 2.5 x 10 in, diagram at least 8 x 12 in. Not required for elevators used as an accessible means of egress (1009.4) or for occupant self-evacuation (3008).
 - **Elevator bank and stair letters** (BC 3002.3.1): bold, contrasting, at least 3 in high. Bank letter above or on the landing sign; stair letter on the occupancy side of the stair door.
 
@@ -68,8 +68,8 @@ On or near the building, plainly visible from the street, contrasting, Arabic nu
 
 ### Other DOB interior signs
 
-- **Exit signs:** BC 1013. **Luminous egress path markings:** BC 1025 and Appendix S, including "NO EXIT" at dead-end doors, sans serif, at least 1 in high (1025.2.9). VERIFY which buildings need them.
-- **Assembly capacity signs (BC 1029.1.4):** at least 12 in wide x 16 in high, red letters on white, lit to at least 5 footcandles. VERIFY that section 1029 applies.
+- **Exit signs, delayed-egress doors, luminous egress markings, hotel room diagrams, accessibility signs:** see `code-index.md`. Luminous path markings do not apply to Group R-2 apartments.
+- **Assembly capacity sign** (BC 1029.1.3): exact wording and size in `code-index.md`. Not needed where all seating is fixed with no standing.
 - **Certificate of occupancy posting:** Admin. Code 28-118.19 and 1 RCNY 4-01. Not for buildings that are entirely Group R-3.
 
 ## 3. HPD signs commonly sold with the above

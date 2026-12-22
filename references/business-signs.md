@@ -66,6 +66,7 @@ Example: C2 store, 30 ft frontage, lit sign. 3 x 30 = 90, cap 50. Answer: 50 sq 
 - **Flashing signs:** listed only for C4, C5-4, C6 (not C6-1A), C7, C8 and M districts. C1 and C2 list non-flashing only.
 - **Window signs:** illuminated, non-flashing business signs in a window are outside the area limit when they total 8 sq ft or less on the lot, 3 per window at most.
 - **Projection over the street line:** 12 in; 18 in for double- or multi-faced signs; 8 ft only in C6-5 and C6-7. In M1-5B, M1-5M and M1-6M, some unlit ground-floor business signs may project 40 in, with conditions (ZR 42-642).
+- **Building Code limit over the sidewalk** (BC 3202.2.1.8): projecting signs may extend up to 10 ft past the street line, with a setback from the curb, but zoning is usually far stricter. **No permanent projecting signs** on parts of some streets, including 5th Avenue (Washington Square North to 110th Street), 34th Street (Park to 7th Avenue), Madison Avenue (23rd to 96th Street) and 57th Street (Lexington to Broadway). More streets are listed, some for lit signs only, in Manhattan and other boroughs: always check the full list.
 - **Awnings and canopies:** unlit, 12 sq ft, letters 12 in high at most, name or address only.
 - **Marquees** (outside C6-5, C6-7): up to 48 in above and 12 in below.
 - **Above the roof:** wall signs may not pass the parapet or roof, except a vertical sign 28 in wide or less, up to 15 ft above roof level.

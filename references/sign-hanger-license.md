@@ -23,6 +23,8 @@ Do not mix up the thresholds:
 | Sign hanger may file without an engineer? | 150 sq ft, **300 lb**, 18 in projection, below second-story ceiling |
 | Special license may hang? | 150 sq ft **and** 1,200 lb |
 
+**Counting size and weight** (DOB Bulletin 2009-001): add up the entire sign, including every letter, group of letters, symbol, image and structural support, even if it goes up in stages. A set of channel letters is one sign, not many small ones.
+
 Check a license on DOB's license search before hiring. The license belongs to a person, not to a company.
 
 ## 2. Supervision (1 RCNY 104-21)
@@ -34,7 +36,7 @@ Check a license on DOB's license search before hiring. The license belongs to a 
 - **Paperwork:** notarized designation on form LIC70. No foreman duties until DOB issues the card. Update within one week when a foreman leaves.
 - **Crew:** everyone hanging signs works under the licensee's supervision.
 - **Suspended scaffold users:** certificate of fitness from the licensee and a valid training card; the licensee keeps written records and copies.
-- **Danger signs with the licensee's name:** some guides say two signs, 18 x 24 in. This was not found in 1 RCNY 104-21 or in the BC 3314 to 3321 text reviewed. Do not quote it as a current rule. Warning signs or barriers to keep the public out from under hoisting equipment **are** required (BC 3316.7.7).
+- **Danger signs, required (Admin. Code 28-415.5.1):** while sign hanging is in progress, two plates or signs at the site, each at least 18 x 24 in, with "DANGER" in letters at least 6 in high and the licensee's name, business address, license type and license number. Warning signs or barriers must also keep the public out from under hoisting equipment (BC 3316.7.7).
 
 ### Critical pick (BC 202)
 

@@ -37,3 +37,14 @@ Checked 2026-12-22 unless noted. Government pages change: open the source for an
 - Zoning, commercial area and lighting (ZR 32-64): https://zr.planning.nyc.gov/print/pdf/node/17865
 - LPC signage guide: https://www.nyc.gov/assets/lpc/downloads/pdf/LPCPermitGuidebook_Chapter5_Signage.pdf
 - LPC proposed 2026 rules: https://www.nyc.gov/assets/lpc/downloads/pdf/Rules/Proposed_Rules_2026_Public_Hearing_11172026.pdf
+- Fire Code Chapter 3: https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-3-2022.pdf
+- Fire Code Chapter 5: https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-5-2022.pdf
+- Fire Code Chapter 9: https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf
+- Fire Code Chapter 50: https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-50-2022.pdf
+- Fire Code, all chapters: https://www.nyc.gov/site/fdny/codes/fire-code/fire-code.page
+- BC 1111.1, accessibility symbol: https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-175613
+- BC Chapter 32, projections over the street: https://up.codes/viewer/new_york_city/nyc-building-code-2022/chapter/32/encroachments-into-the-public-right-of-way
+- Admin. Code Title 28 (2014 edition with Articles 401 and 415): https://www.nyc.gov/assets/buildings/building_code/2014_CC_AC_Total.pdf
+- DOB Bulletin 2009-001, measuring signs: https://www.nyc.gov/assets/buildings/bldgs_bulletins/bb_2009-001.pdf
+- DOB sign work and site requirements: https://www.nyc.gov/site/buildings/industry/project-requirements-skilled-trades-signs-n-site-req.page
+- DOB industry notices (operator licenses): https://www.nyc.gov/site/buildings/safety/updates-industry-notices.page

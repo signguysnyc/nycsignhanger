@@ -8,6 +8,8 @@ A Claude skill for New York City sign work. It answers from the rules, names the
 - Signs required in buildings: FDNY, DOB and HPD
 - Business signs: zoning size limits, permits, who can file, Building Code Appendix H
 - Special and Master Sign Hanger licenses: who can hang what, supervision, applying, exam prep
+- Master Sign Hanger responsibilities: job checklists, supervision, danger signs, accidents, and what is in or out of scope
+- A section-by-section sign index for the 2022 Building Code and Fire Code chapters reviewed
 - A small calculator for sign area, license class, plastic limits and rigging study math
 
 Rules checked December 22, 2026. Anything marked **VERIFY** was not confirmed against the full code text.

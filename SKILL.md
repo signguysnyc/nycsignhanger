@@ -17,6 +17,8 @@ Read only what the question needs. Read it before answering: do not answer from 
 | Signs required inside or on a building: apartments, hotels, stairs, elevators, FDNY notices, HPD lobby signs, TCO | `references/buildings.md` |
 | A business sign: size, zoning, permit, filing, materials, awning, blade, roof sign, landmarks, sign violations, Local Law 15 | `references/business-signs.md` |
 | Who may hang a sign, sign hanger licenses, foremen, supervision, exam prep, rigging math | `references/sign-hanger-license.md` |
+| Reviewing a job, licensee duties, site checklist, what is in or out of our scope, accidents | `references/msh-responsibilities.md` |
+| Scanning a building, plans or a sign schedule against the Building Code and Fire Code; exit, door, re-entry, accessibility, fire equipment or hazard signs | `references/code-index.md` |
 | Links to official text | `references/sources.md` |
 
 For area, license class, plastic or rigging arithmetic, run `python3 scripts/sign_calc.py --help`. If code cannot run, use the formulas in the references and show the working.
@@ -32,6 +34,16 @@ For area, license class, plastic or rigging arithmetic, run `python3 scripts/sig
 4. **List what the customer must supply.**
 5. **Before artwork or a large order,** open the official source for anything marked VERIFY. If it cannot be opened, keep the mark.
 
+## Scope
+
+Know everything a Master Sign Hanger answers for, but keep the work to the sign company's scope. For any job, plan review or site question, label each item:
+
+- **Our scope:** in the signed contract, estimate or purchase order
+- **Coordinate:** done by others, but the sign depends on it
+- **Advise only:** outside the sign scope; point it out in writing, never do it or price it as included
+
+If the contract is not available, say the split is an assumption. Report dangers even when they are out of scope.
+
 ## Rules that do not bend
 
 - Never present a guessed size, height, wording or fee as code. Write "not specified in the rule" or "VERIFY".
@@ -41,6 +53,7 @@ For area, license class, plastic or rigging arithmetic, run `python3 scripts/sig
 - Do not help hang a sign without a required license or permit, use someone else's license number, backdate experience, or misstate size or weight.
 - Rigging results are for study and rough checks. A qualified person plans every real lift.
 - Use official text and artwork for government notices. Do not retype or translate them.
+- Leave electrical, plumbing, fire protection, crane operation and engineering work to people licensed for it.
 - Outside this skill: OSHA site signs, DOT street signs, special zoning districts, FDNY system-specific room signs. Say so and point to the source.
 
 ## Proof checklist
