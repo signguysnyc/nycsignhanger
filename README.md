@@ -14,7 +14,7 @@ Rules checked December 22, 2026. Anything marked **VERIFY** was not confirmed ag
 
 ## Install in the Claude app
 
-1. Download [`signhanger.skill`](https://github.com/signguysnyc/signhanger/raw/main/signhanger.skill).
+1. Download [`signhanger.skill`](https://github.com/signguysnyc/nyc-required-signage/raw/main/signhanger.skill).
 2. In Claude, open the skills area in settings or customization and upload the file. Menu names vary by app version, and your organization has to allow uploaded skills.
 3. Start a new chat and type `/signhanger` followed by your question.
 
@@ -23,7 +23,7 @@ If you installed the older `nyc-required-signage` skill, remove it. This one rep
 ## Install in Claude Code
 
 ```
-git clone https://github.com/signguysnyc/signhanger.git ~/.claude/skills/signhanger
+git clone https://github.com/signguysnyc/nyc-required-signage.git ~/.claude/skills/signhanger
 ```
 
 ## Try it
