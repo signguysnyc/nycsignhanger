@@ -1,25 +1,38 @@
-# NYC required signage skill
+# signhanger
 
-A Claude skill for specifying, quoting and proofing signs required in New York City by the Department of Buildings (DOB), the Fire Department (FDNY) and Housing Preservation and Development (HPD), including construction fence and sidewalk shed panels.
+A Claude skill for New York City sign work. It answers from the rules, names the code section, and marks what still needs checking.
 
-Researched December 22, 2026. Items marked **VERIFY** in the skill were not confirmed against the full code text.
+**Covers**
 
-## Install
+- Construction site signs: DOB fence and sidewalk shed panels, FDNY site signs
+- Signs required in buildings: FDNY, DOB and HPD
+- Business signs: zoning size limits, permits, who can file, Building Code Appendix H
+- Special and Master Sign Hanger licenses: who can hang what, supervision, applying, exam prep
+- A small calculator for sign area, license class, plastic limits and rigging study math
 
-**Claude app:** download this repository as a ZIP and upload it as a skill, if your plan and organization allow it.
+Rules checked December 22, 2026. Anything marked **VERIFY** was not confirmed against the full code text.
 
-**Claude Code:**
+## Install in the Claude app
+
+1. Download [`signhanger.skill`](https://github.com/signguysnyc/signhanger/raw/main/signhanger.skill).
+2. In Claude, open the skills area in settings or customization and upload the file. Menu names vary by app version, and your organization has to allow uploaded skills.
+3. Start a new chat and type `/signhanger` followed by your question.
+
+If you installed the older `nyc-required-signage` skill, remove it. This one replaces it.
+
+## Install in Claude Code
 
 ```
-git clone https://github.com/signguysnyc/nyc-required-signage.git ~/.claude/skills/nyc-required-signage
+git clone https://github.com/signguysnyc/signhanger.git ~/.claude/skills/signhanger
 ```
 
 ## Try it
 
-- "What signs does a 45 ft wide new building site with a fence and sidewalk shed need?"
-- "Build a sign schedule for a 6-story apartment building, 10 units per floor, no sprinklers."
-- "Check this fence panel proof against the code."
+- `/signhanger What signs does a 45 ft wide new building site with a fence and sidewalk shed need?`
+- `/signhanger C2 store, 30 ft of frontage, wants a lit sign. How big can it be?`
+- `/signhanger 60 sq ft wall sign, 400 lb, projects 12 inches. Who can hang it and who files?`
+- `/signhanger Give me 10 practice questions for the Master Sign Hanger exam.`
 
 ## Disclaimer
 
-General reference, not legal or professional advice, and not affiliated with or endorsed by the City of New York. Rules change. Confirm requirements with the current code, the agency or your registered design professional.
+General reference, not legal, engineering or safety advice. Not affiliated with or endorsed by the City of New York. Confirm requirements with the current code, the agency or a registered design professional. A qualified person must plan every lift.
