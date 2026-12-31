@@ -1,0 +1,19 @@
+# CodeRabbit reviews each pull request. All settings: https://docs.coderabbit.ai/reference/configuration
+language: en-US
+reviews:
+  profile: chill
+  auto_review:
+    enabled: true
+    drafts: false
+    base_branches: ["^audit-base$"]
+  path_filters:
+    - "!**/*.skill"
+  path_instructions:
+    - path: "references/**"
+      instructions: |
+        Public reference on NYC sign rules. Flag a rule with no code section, numbers that disagree between files, and any private company detail.
+    - path: "scripts/**"
+      instructions: |
+        The limits must match references/. Flag any change without a matching test.
+chat:
+  allow_non_org_members: false
