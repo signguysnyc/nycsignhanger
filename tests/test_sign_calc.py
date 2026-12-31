@@ -52,6 +52,11 @@ class Arithmetic(unittest.TestCase):
             with self.subTest(kind=kind, area=area):
                 self.assertEqual(c.plastic(kind, area), allowed)
 
+    def test_plastic_on_a_sign_lit_from_inside(self):
+        for area, allowed in [(100, 100), (200, 200), (1000, 200)]:
+            with self.subTest(area=area):
+                self.assertEqual(c.plastic("wall", area, True), allowed)
+
     def test_counterweight(self):
         self.assertEqual(c.counterweight(1000, 2, 16), 500)
 
@@ -69,6 +74,13 @@ class Arithmetic(unittest.TestCase):
 class CommandLine(unittest.TestCase):
     def run_it(self, *args):
         return subprocess.run([sys.executable, str(SCRIPTS / "sign_calc.py"), *args], capture_output=True, text=True)
+
+    def test_plastic_says_which_signs_the_answer_is_for(self):
+        plain, inside = (self.run_it("plastic", "--type", "wall", "--area", "1000", *more).stdout for more in ((), ("--internally-lit",)))
+        self.assertIn("575 sq ft", plain)
+        self.assertIn("noncombustible", plain)
+        self.assertIn("not lit from inside", plain)
+        self.assertIn("200 sq ft", inside)
 
     def test_answers(self):
         r = self.run_it("counterweight", "--load", "1000", "--overhang", "2", "--backspan", "16", "--unit", "50")

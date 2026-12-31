@@ -63,10 +63,13 @@ def hang(area, weight, projection=0, special=False):
     return lic, filing
 
 
-def plastic(kind, area):
-    """Approved plastic allowed on a noncombustible sign, sq ft (BC H107.1.3)."""
+def plastic(kind, area, inside=False):
+    """Approved plastic allowed on the display surface, sq ft. inside = lit from inside: BC H107.1.2, any construction.
+    Otherwise BC H107.1.3, for a sign that must be noncombustible."""
     if area <= 0:
         raise ValueError("area must be above zero")
+    if inside:
+        return min(area, 200)
     rate, cap = (0.5, 1050) if kind in ("wall", "ground") else (0.25, 575)
     return area if area <= 150 else min(150 + rate * (area - 150), cap)
 
@@ -101,6 +104,7 @@ def main():
     a = s.add_parser("plastic")
     a.add_argument("--type", required=True, choices=["wall", "ground", "roof", "projecting", "marquee"])
     a.add_argument("--area", type=float, required=True)
+    a.add_argument("--internally-lit", action="store_true", help="lit from inside, such as a lightbox")
     a = s.add_parser("counterweight")
     for f in ("load", "overhang", "backspan"):
         a.add_argument("--" + f, type=float, required=True)
@@ -123,7 +127,10 @@ def main():
             print("Hang:", lic)
             print("File (if a permit is needed):", filing)
         elif v.cmd == "plastic":
-            print(f"Approved plastic: {plastic(v.type, v.area):g} sq ft")
+            print(f"Approved plastic: {plastic(v.type, v.area, v.internally_lit):g} sq ft")
+            print("Basis:", "BC H107.1.2, lit from inside" if v.internally_lit else
+                  "BC H107.1.3, only for a sign that is not lit from inside and must be noncombustible. "
+                  "Lit from inside: add --internally-lit. Combustible sign: look up H107.1.3.2 and H107.1.3.4")
         elif v.cmd == "counterweight":
             if v.unit is not None and v.unit <= 0:
                 raise ValueError("unit must be above zero")
