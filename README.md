@@ -38,3 +38,7 @@ git clone https://github.com/signguysnyc/nycsignhanger.git ~/.claude/skills/sign
 ## Disclaimer
 
 General reference, not legal, engineering or safety advice. Not affiliated with or endorsed by the City of New York. Confirm requirements with the current code, the agency or a registered design professional. A qualified person must plan every lift.
+
+## Checks
+
+`python3 -m unittest discover -s tests` tests the calculator, and GitHub runs it on every change. CodeRabbit reviews pull requests using `.coderabbit.yaml`, once it is installed on GitHub for this repo.
