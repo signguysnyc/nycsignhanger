@@ -20,7 +20,7 @@ Do not mix up the thresholds:
 |---|---|
 | Permit exempt? | 6 sq ft (wall sign, unlit) or painted |
 | License exempt? | 75 sq ft **and** 25 lb |
-| Sign hanger may file without an engineer? | 150 sq ft, **300 lb**, 18 in projection, below second-story ceiling |
+| Sign hanger may file without an engineer? | 150 sq ft, **300 lb**, 18 in projection, below second-story ceiling, and no structural work beyond a frame or support that keeps the sign rigid |
 | Special license may hang? | 150 sq ft **and** 1,200 lb |
 
 **Counting size and weight** (DOB Bulletin 2009-001): add up the entire sign, including every letter, group of letters, symbol, image and structural support, even if it goes up in stages. A set of channel letters is one sign, not many small ones.

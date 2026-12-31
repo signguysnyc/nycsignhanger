@@ -32,6 +32,8 @@ For signs a customer wants (storefront, blade, channel letters, awning, roof, wa
 | Weight | 300 lb or less in total, even if built in stages |
 | Anchors | Mechanical, 12 in on center, at least 4, able to hold 5 times the sign's weight |
 
+**Structural work changes this:** if the job needs structural work beyond a frame or support that only keeps the sign rigid, a registered design professional must design all the structural plans (1 RCNY 105-04(d)(6)), even when every limit above is met.
+
 Rooftop signs, marquees, digital signs, and signs projecting more than 18 in over the street line always need a registered design professional. **Do not confuse 300 lb (filing) with 1,200 lb (Special license to hang).**
 
 **Local Law 15 of 2026: existing business signs.** Three separate things, each with its own test (DOB page, checked 2026-12-22):
@@ -119,7 +121,7 @@ Height: not above the ground-floor ceiling or 20 ft above the curb, whichever is
 
 **Fully noncombustible:** always inside the fire districts, and always for projecting and marquee signs. Outside them: ground signs over 25 ft or 2,500 sq ft, roof signs over 65 ft or 1,500 sq ft, wall signs over 500 sq ft.
 
-**Approved plastic on noncombustible signs:** first 150 sq ft may be all plastic. Above that, ground and wall signs add 50% of the excess (cap 1,050 sq ft); roof, projecting and marquee signs add 25% (cap 575 sq ft).
+**Approved plastic on noncombustible signs not lit from inside** (H107.1.3; lit from inside, the 200 sq ft limit above applies)**:** first 150 sq ft may be all plastic. Above that, ground and wall signs add 50% of the excess (cap 1,050 sq ft); roof, projecting and marquee signs add 25% (cap 575 sq ft).
 
 ## 5. Landmarks and historic districts (LPC staff-level rules, 63 RCNY 2-13)
 
