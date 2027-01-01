@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/images/logo.png" alt="Sign Guys NYC logo" width="160"></p>
+
 # signhanger
 
 A Claude skill for New York City sign work. It answers from the rules, names the code section, and marks what still needs checking.
